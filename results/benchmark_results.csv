@@ -1,0 +1,9 @@
+grid_size,vertices,directed_edges,algorithm,median_time_ms,median_peak_memory_kb,explored_vertices,queue_pushes,queue_pops,correctness
+10x10,100,360,Dijkstra,0.1156,8.8,100,124,123,PASS
+10x10,100,360,A*,0.361,11.32,100,125,123,PASS
+20x20,400,1520,Dijkstra,0.5653,41.99,399,470,469,PASS
+20x20,400,1520,A*,2.1838,45.98,393,488,473,PASS
+30x30,900,3480,Dijkstra,2.414,89.29,899,1073,1072,PASS
+30x30,900,3480,A*,4.0572,108.14,898,1095,1092,PASS
+40x40,1600,6240,Dijkstra,2.1645,174.49,1600,1938,1938,PASS
+40x40,1600,6240,A*,6.6519,196.02,1600,1987,1986,PASS

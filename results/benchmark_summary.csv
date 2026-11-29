@@ -1,0 +1,13 @@
+grid_size,vertices,directed_edges,algorithm,measurements,median_time_ms,std_time_ms,median_explored_vertices,median_queue_pushes,median_queue_pops,median_peak_memory_kb,correctness,algorithm_label
+10x10,100,360,Dijkstra,55,0.0415,0.024183,99,120,117,8.72,PASS,Dijkstra
+10x10,100,360,A*_search,55,0.050792,0.01503,96,119,109,9.0,PASS,A* (search only)
+10x10,100,360,A*_end_to_end,55,0.0885,0.028545,96,119,109,11.32,PASS,A* (end-to-end)
+20x20,400,1520,Dijkstra,55,0.184417,0.008817,400,474,474,41.97,PASS,Dijkstra
+20x20,400,1520,A*_search,55,0.231875,0.015839,400,478,478,42.25,PASS,A* (search only)
+20x20,400,1520,A*_end_to_end,55,0.388,0.04024,400,478,478,45.96,PASS,A* (end-to-end)
+30x30,900,3480,Dijkstra,55,0.435,0.031863,900,1067,1066,89.27,PASS,Dijkstra
+30x30,900,3480,A*_search,55,0.54475,0.024296,897,1086,1080,89.55,PASS,A* (search only)
+30x30,900,3480,A*_end_to_end,55,0.899625,0.063925,897,1086,1080,108.12,PASS,A* (end-to-end)
+40x40,1600,6240,Dijkstra,55,0.823084,0.033801,1600,1930,1929,174.47,PASS,Dijkstra
+40x40,1600,6240,A*_search,55,1.032667,0.040612,1599,1985,1978,174.75,PASS,A* (search only)
+40x40,1600,6240,A*_end_to_end,55,1.665167,0.029509,1599,1985,1978,195.99,PASS,A* (end-to-end)
